@@ -1,0 +1,22 @@
+{
+  "uuid": "gnome-shell-enhanced@mcda",
+  "name": "GNOME Shell Enhanced",
+  "description": "Blur e transparência no GNOME Shell, painel adaptativo, docks, sombras e integração opcional com GTK/Ptyxis.",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "version": 1,
+  "version-name": "1.0.0",
+  "settings-schema": "org.gnome.shell.extensions.gnome-shell-enhanced",
+  "session-modes": [
+    "user",
+    "unlock-dialog"
+  ],
+  "url": "https://github.com/mcdalbu/gnome-shell-enhanced"
+}

@@ -1,0 +1,13 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
+
+#panel.gse-panel-shadow-dark StLabel,
+#panel.gse-panel-shadow-dark StIcon {
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.95);
+    icon-shadow: 0 1px 3px rgba(0, 0, 0, 0.95);
+}
+
+#panel.gse-panel-shadow-light StLabel,
+#panel.gse-panel-shadow-light StIcon {
+    text-shadow: 0 0 3px rgba(255, 255, 255, 0.95);
+    icon-shadow: 0 0 3px rgba(255, 255, 255, 0.95);
+}
